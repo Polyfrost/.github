@@ -6,7 +6,7 @@ We're a team of developers, designers, and enthusiasts focused on making the bes
 
 * 👍 Want to learn more about us? [Check out our website](https://polyfrost.org)
 * 🐛 Did you run into a bug? [Open a bug report](https://github.com/Polyfrost/OneConfig/issues/new?assignees=&labels=bug&template=bug_report.yml)
-* ⚠️ Service interuptions? [Check out Polyfrost Status](https://status.polyfrost.org/)
+* ⚠️ Service interruptions? [Check out Polyfrost Status](https://status.polyfrost.org/)
 * 🦩 Feeling social? [Join our discord community](https://polyfrost.org/discord)
 
 ## [We 💕 open source](https://polyfrost.org/oss/)
